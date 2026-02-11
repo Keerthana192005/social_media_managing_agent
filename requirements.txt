@@ -1,0 +1,2 @@
+# Optional: add an LLM client like openai if you wire up an API later
+openai==0.27.0

@@ -1,0 +1,7 @@
+{
+  "label": "smallholder farmers",
+  "age_range": "25-54",
+  "top_interests": ["organic farming", "irrigation", "crop rotation"],
+  "timezone": "Africa/Nairobi",
+  "active_hours": ["07:00-09:00", "18:00-20:00"]
+}

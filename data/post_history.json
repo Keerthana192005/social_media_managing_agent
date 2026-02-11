@@ -1,0 +1,18 @@
+[
+  {
+    "id": "p1",
+    "caption": "Quick tips on organic pest control",
+    "likes": 34,
+    "comments": 6,
+    "tags": ["#organicfarming", "#pestcontrol"],
+    "timestamp": "2026-02-01T09:00:00"
+  },
+  {
+    "id": "p2",
+    "caption": "How crop rotation improved yields last season",
+    "likes": 48,
+    "comments": 12,
+    "tags": ["#croprotation", "#sustainable"],
+    "timestamp": "2026-01-20T18:30:00"
+  }
+]
